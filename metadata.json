@@ -1,0 +1,8 @@
+{
+  "name": "Smart E-Challan & Traffic Awareness",
+  "description": "A comprehensive Pakistani traffic management and awareness application featuring E-Challan checking, vehicle scanning, traffic rules database, and an AI-powered traffic assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
